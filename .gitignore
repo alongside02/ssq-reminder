@@ -1,0 +1,16 @@
+/signing/
+/work/
+/release/
+*.apk
+*.aab
+*.p12
+*.pem
+*.jks
+*.keystore
+*.idsig
+pass.txt
+local.properties
+.env*
+.idea/
+.vscode/
+*.class
